@@ -1,0 +1,15 @@
+.env
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Trazas locales de MLflow (backend SQLite, ver src/agent.py)
+mlflow.db
+mlruns/
+
+# Detalle de la ultima corrida de evaluacion (ver Tests/run_evaluation.py):
+# puede crecer bastante segun el dataset, no vale la pena versionarlo.
+Tests/eval_results.csv

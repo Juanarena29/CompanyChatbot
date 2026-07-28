@@ -1,0 +1,20 @@
+[project]
+name = "adventureworks-text2sql-agent"
+version = "0.1.0"
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+include = ["src*", "ops*", "consumer*"]
+
+[tool.pytest.ini_options]
+testpaths = ["Tests"]
+addopts = "-m 'not manual'"
+markers = [
+    "manual: test que pega contra Databricks/OpenAI reales; no corre en CI, solo a mano (ver docstring de cada test).",
+]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]

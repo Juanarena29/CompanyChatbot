@@ -1,0 +1,21 @@
+databricks-sql-connector>=3.0.0
+databricks-sdk>=0.20.0
+python-dotenv>=1.0.0
+sqlglot>=11.0.0
+requests>=2.31.0
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-openai>=0.2.0
+langgraph>=0.2.0
+mlflow>=3.1.0
+pytest>=8.0.0
+
+# Opcional: solo si MLFLOW_GENAI_JUDGE_MODEL=databricks (juez nativo de
+# Databricks Agent Evaluation en Tests/run_evaluation.py). No hace falta
+# para el juez de OpenAI (default). Ver Files/04-evaluacion-agente.md.
+databricks-agents>=1.0.0
+
+# Registro en Unity Catalog Model Registry (paso 5, ops/register_model.py):
+# subir los artefactos de una version de modelo requiere el SDK de storage
+# del cloud del workspace. Este proyecto corre sobre Azure Databricks.
+mlflow[databricks]>=3.1.0
